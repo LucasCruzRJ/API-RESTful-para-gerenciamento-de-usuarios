@@ -86,25 +86,26 @@ http://localhost:3000
 
 ## Estrutura do Projeto (simplificada)
 
-src/
-controllers/
-UserController.js
-models/
-User.js
-config/
-database.js
-database/
-migrations/
-index.js
-docker-compose.yml
+src/ <br>
+--controllers/ <br>
+----UserController.js <br>
+--models/ <br>
+----User.js <br>
+--config/ <br>
+----database.js <br>
+--database/ <br>
+----migrations/ <br>
+index.js <br>
+docker-compose.yml <br>
 
 ## Testando a API
 
 Você pode testar usando Insomnia, Postman ou qualquer cliente HTTP.
 
 Exemplo de criação de usuário:
-{
-"name": "Lucas",
-"age": 28,
-"email": "lucas@gmail.com"
+
+{ <br>
+"name": "Lucas", <br>
+"age": 28, <br>
+"email": "lucas@gmail.com" <br>
 }
